@@ -10,3 +10,5 @@
     * generated pdf and images of previous events
 * Github: contains past posters in png format (for previous colloquial: `images/talks`)
 
+## Sample
+![image](https://github.com/cumathsoc/cumathsoc.github.io/assets/17998930/aaf5912f-fcd9-44c0-a9e2-53d86401a0b5)
