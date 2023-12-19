@@ -16,7 +16,7 @@
 * Youtube API: to grab videos
 
 ## Powered By
-* Github Pages: hosts static site
+* Github Pages: hosts static site and hosts our code
 * Oracle Cloud: hosts backend to verify and provide video content to the user
 * Cloudflare
 * OpenSSL: for encryption
